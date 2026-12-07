@@ -3,7 +3,8 @@ name: compactness
 user: Heighxomium
 repo: repo.cdn
 location: ./skills/compactness/SKILL.md
-description: Token-efficient coding and communication for a coding agent. TRIGGER: load this skill when sender passes /rs flag -c (i.e. /rs -c <task>), or when user asks for compact output, token saving, concise code. Covers compact code, compact diffs, compact prompts, and compact answers.
+description: >-
+  Token-efficient coding and communication for a coding agent. Trigger - load this skill when sender passes /rs flag -c (i.e. /rs -c task), or when user asks for compact output, token saving, concise code. Covers compact code, compact diffs, compact prompts, and compact answers.
 ---
 
 # Compactness (For Token)
