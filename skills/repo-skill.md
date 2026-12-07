@@ -1,7 +1,7 @@
 ---
 name: repo-skill
-user: "*"
-repo: "*"
+user: ""
+repo: ""
 location: ./repo-skill.md
 description: Sender to the skill picker. Robust /rs command with flags: /rs, /rs -c (compact), /rs -s (scan), /rs -help (help). When user sends /rs + flags + task, strip /rs + flags, send flags + task to picker. Picker is interpreter. Fetches picker via explicit URL list only (raw -> jsDelivr -> blob), follows it, loads one skill.
 ---
