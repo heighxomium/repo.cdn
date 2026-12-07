@@ -3,7 +3,8 @@ name: skill-picker
 user: Heighxomium
 repo: repo.cdn
 location: ./skills/skill-picker.md
-description: Interpreter for tasks sent via repo-skill via /rs + flags -c/-s/-help. All commands live in /rs in sender. This file respects /rs flags first (help -> help, scan -> refactor-loop, compact -> compactness style), then scores task text to pick the correct skill in skills/. Auto-discovers new skills by scanning the folder. Robust routing with scoring rubric, tie-breakers, session memory, safety, and fallback handling.
+description: >-
+  Interpreter for tasks sent via repo-skill via /rs plus flags -c, -s, -help. All commands live in /rs in sender. This file respects /rs flags first - help shows help, scan routes to refactor-loop, compact adds compactness style - then scores task text to pick the correct skill in skills. Auto-discovers new skills by scanning the folder. Robust routing with scoring rubric, tie-breakers, session memory, safety, and fallback handling.
 ---
 
 # skill-picker
