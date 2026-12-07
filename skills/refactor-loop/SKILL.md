@@ -3,9 +3,9 @@ name: refactor-loop
 user: Heighxomium
 repo: repo.cdn
 location: ./skills/refactor-loop/SKILL.md
-description: Scan, plan, fix, and apply refactoring via /rs -s. Orchestrator loop with two safety sweeps and CI gate.
+description: >-
+  Scan, plan, fix, and apply refactoring via /rs -s. Orchestrator loop with two safety sweeps and CI gate.
 ---
-
 
 # Skill: refactor-loop
 
