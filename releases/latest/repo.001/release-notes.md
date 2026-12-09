@@ -1,7 +1,7 @@
-# v.2026.1209.564.48276164193
+# v.2026.1209.594.48333785051
 
-- Published: 2026-12-09T10:31:24Z
-- Commit: cab0743b9addf3272f4784a597f2c87624dc208d
+- Published: 2026-12-09T15:44:51Z
+- Commit: 270b4fdd2a6913cf28f0b98fb0eaa8b12a720259
 
 ## Download
 
@@ -13,4 +13,4 @@ The `.aab` bundle and the hardening report are attached to the GitHub release in
 
 ## Files
 
-- `app-release.apk` — 9539852 bytes, sha256 `36d76aee1240506f325f194c926b20ecc0c15a9b1779415fafdde70a509ca503`
+- `app-release.apk` — 9572656 bytes, sha256 `c2563751628fdbcdfdf3eb307b65e01f11076d2de2177644261b29ed34e11738`
