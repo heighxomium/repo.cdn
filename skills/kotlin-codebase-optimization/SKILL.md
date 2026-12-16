@@ -1,6 +1,7 @@
 ---
 name: kotlin-codebase-optimization
-description: Make a Kotlin / Android codebase measurably faster, lighter, and more responsive without sacrificing readability or correctness. Use for performance reviews, refactors, new features, and build optimization. Covers language-level efficiency, collections, coroutines and Flow, memory, Compose and Views, architecture, I/O, and build tooling.
+description: >-
+ Make a Kotlin / Android codebase measurably faster, lighter, and more responsive without sacrificing readability or correctness. Use for performance reviews, refactors, new features, and build optimization. Covers language-level efficiency, collections, coroutines and Flow, memory, Compose and Views, architecture, I/O, and build tooling.
 ---
 
 # Kotlin Codebase Efficiency & Optimization Skill
