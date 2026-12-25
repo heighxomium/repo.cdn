@@ -1,0 +1,17 @@
+{
+  "apkSha256": "1b86a342296cf94e1afcfc6592b1f5125304f4669c241dc9151aa6dfcc668b2a",
+  "apkUrl": "https://github.com/heighxomium/repo.cdn/releases/download/r1.v.2026.1225.35.51831830760/app-release.apk",
+  "fallbackSources": [],
+  "minSdk": 29,
+  "primarySource": "github",
+  "releaseNotes": "App release v.2026.1225.35.51831830760\n",
+  "rollbackPolicy": {
+    "keepPrevious": true,
+    "maxRetries": 3
+  },
+  "schemaVersion": 1,
+  "signingCertSha256": "93d7a9398a6c979609755c61bd777c5d1d1a15bd8357a5085a9399de7e7e3969",
+  "targetSdk": 36,
+  "versionCode": 261225035,
+  "versionName": "v.2026.1225.35.51831830760"
+}
